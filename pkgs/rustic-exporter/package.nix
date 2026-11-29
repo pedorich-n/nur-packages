@@ -4,6 +4,7 @@
   nix-update-script,
   pkg-config,
   zstd,
+  aws-lc,
   lib,
 }:
 rustPlatform.buildRustPackage (finalAttrs: {
@@ -21,7 +22,10 @@ rustPlatform.buildRustPackage (finalAttrs: {
 
   nativeBuildInputs = [ pkg-config ];
 
-  buildInputs = [ zstd ];
+  buildInputs = [
+    zstd
+    aws-lc
+  ];
 
   passthru = {
     updateScript = nix-update-script {
