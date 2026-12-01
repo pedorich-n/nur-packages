@@ -15,7 +15,7 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "plannotator";
-  version = "0.29.8";
+  version = "0.29.10";
 
   __structuredAttrs = true;
   strictDeps = true;
@@ -24,7 +24,7 @@ stdenv.mkDerivation (finalAttrs: {
     owner = "backnotprop";
     repo = "plannotator";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-G+3RDkaRGp0zAjM29zCOLVYgU+7UlEv5hTiBHy20xx8=";
+    hash = "sha256-ygE77v8kvsX1vCG5Wa5SegXzV4gQzf3Bcrplp8IDxxg=";
   };
 
   nodeModules = stdenv.mkDerivation {
@@ -73,7 +73,7 @@ stdenv.mkDerivation (finalAttrs: {
     dontFixup = true;
 
     outputHashMode = "recursive";
-    outputHash = "sha256-ia5bk7Ymv09rnr5BOJJ6cOuQlmeoLL63RFY4Ycqrh1I=";
+    outputHash = "sha256-43+oCr0TR6cxSmnIjA0cEsvZ3VYmbybKsDCMfRrTZho=";
   };
 
   nativeBuildInputs = [
