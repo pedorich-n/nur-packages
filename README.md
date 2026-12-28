@@ -18,6 +18,7 @@
 - **[rustic-exporter](https://github.com/timtorChen/rustic-exporter)** `0.1.0-rc.13` — Prometheus exporter for rustic/restic backup
 - **[safebucket](https://github.com/safebucket/safebucket)** `0.9.0` — On-prem file sharing made simple, fast and safe.
 - **`sievectl`** — Machine-first ManageSieve CLI based on managesieve python library
+- **[zsh-tab-title](https://github.com/trystan2k/zsh-tab-title)** `3.4.0-unstable-2026-05-28` — Zsh plugin to set the terminal tab title according to current directory or running process
 
 ### NixOS Modules
 
