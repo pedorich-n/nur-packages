@@ -15,6 +15,7 @@
 ### Packages (and overlays)
 
 - **[error-pages](https://tarampampam.github.io/error-pages)** `4.2.8` — Static error pages generator for HTTP servers
+- **[otto-light-theme](https://gitlab.com/jomada/otto-light)** `unstable-2025-01-17` — Otto Light theme for KDE Plasma
 - **[otto-theme](https://gitlab.com/jomada/otto)** `unstable-2025-01-17` — Otto theme for KDE Plasma
 - **[rustic-exporter](https://github.com/timtorChen/rustic-exporter)** `0.1.0-rc.13` — Prometheus exporter for rustic/restic backup
 - **[safebucket](https://github.com/safebucket/safebucket)** `0.9.0` — On-prem file sharing made simple, fast and safe.
