@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Setup job
-        uses: pedorich-n/github-workflows/.github/actions/setup-nix-job@8bed9a7971789e6670e57dc23d7fabfb36221326 # main
+        uses: pedorich-n/github-workflows/.github/actions/setup-nix-job@b4823bebbaa5d8441b2272e4628e1544fc3bc710 # main
 
       - name: Build docs
         id: build
